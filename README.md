@@ -12,9 +12,7 @@ The application recognizes an actor from an uploaded image using face recognitio
 - Fast similarity search using FAISS
 - Movie recommendations from TMDb API
 - SQLite caching to reduce repeated API calls
-- Interactive API documentation using Swagger UI
 - REST API built with FastAPI
-- Supports JPG, JPEG and PNG images
 
 ---
 
